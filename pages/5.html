@@ -1,0 +1,370 @@
+<article class="safety-measures">
+    <h1>5. Меры безопасности</h1>
+    <p>В данном разделе рассмотрены конструкторско-технологические решения, обеспечивающие надёжную и безопасную работу изделия при воздействии внешних климатических и механических факторов, а также приведены расчётные данные механических параметров печатного узла.</p>
+
+    <h2 class="table-subtitle" id="vnesh_zasch">5.1. Защита от внешних воздействий</h2>
+    <p>Печатная плата лампового гитарного перегруза выполнена из современного фольгированного стеклотекстолита марки <b>FR4</b>, обладающего высокими диэлектрическими свойствами, механической прочностью и стойкостью к расслоению.</p>
+
+    <h3 class="section-title-3">Конструктивные параметры печатного узла</h3>
+    <div class="constructive-info" style="background: #ffffff; padding: 20px; border-radius: 8px; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px rgba(0,0,0,0.05); margin-bottom: 25px;">
+        <ul style="padding-left: 20px; color: #1e293b; line-height: 1.6; margin: 0;">
+            <li style="margin-bottom: 8px;"><b>Геометрические размеры платы:</b> $100 \times 60 \text{ мм}$ при толщине основания $h = 1,61 \text{ мм}$.</li>
+            <li style="margin-bottom: 8px;"><b>Способ крепления:</b> Жесткая фиксация в корпусе изделия в четырёх точках на металлических стойках с гайками.</li>
+            <li style="margin-bottom: 8px;"><b>Межосевые расстояния крепежа:</b> $90 \text{ мм}$ по длинной стороне и $50 \text{ мм}$ по короткой стороне платы.</li>
+            <li style="margin-bottom: 8px;"><b>Масса незаполненной платы:</b> $11,59 \cdot 10^{-3} \text{ кг}$.</li>
+            <li style="margin-bottom: 8px;"><b>Цилиндрическая жёсткость платы (D):</b> $10,964 \text{ Н} \cdot \text{ м}$.</li>
+            <li style="margin-bottom: 0;"><b>Собственная частота печатного узла ($f_0$):</b> $2\ 805 \text{ Гц}$.</li>
+        </ul>
+    </div>
+
+    <h3 class="section-title-3">Сводная ведомость масс компонентов платы</h3>
+    <div class="table-responsive" style="margin-bottom: 25px;">
+        <table class="components-table">
+            <thead>
+            <tr>
+                <th>Группа элементов</th>
+                <th>Условные обозначения</th>
+                <th style="text-align: center;">Масса 1 шт., г</th>
+                <th style="text-align: center;">Кол-во</th>
+                <th style="text-align: center;">Масса общая, г</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Резисторы SMD 0805</td>
+                <td>R1-R18</td>
+                <td style="text-align: center;">0,022</td>
+                <td style="text-align: center; font-weight: bold;">18</td>
+                <td style="text-align: center; font-weight: bold;">0,396</td>
+            </tr>
+            <tr>
+                <td>Конд. керамич. SMD 0402 (MLCC)</td>
+                <td>C1, C3-C10</td>
+                <td style="text-align: center;">0,002</td>
+                <td style="text-align: center; font-weight: bold;">9</td>
+                <td style="text-align: center; font-weight: bold;">0,014</td>
+            </tr>
+            <tr>
+                <td>Конд. электролит. Al $(4 \times 5,4 \text{ мм})$</td>
+                <td>C2</td>
+                <td style="text-align: center;">0,400</td>
+                <td style="text-align: center; font-weight: bold;">1</td>
+                <td style="text-align: center; font-weight: bold;">0,400</td>
+            </tr>
+            <tr>
+                <td>Конд. электролит. Al $(D10 \times 10,5 \text{ мм})$</td>
+                <td>C11, C12</td>
+                <td style="text-align: center;">4,000</td>
+                <td style="text-align: center; font-weight: bold;">2</td>
+                <td style="text-align: center; font-weight: bold;">8,000</td>
+            </tr>
+            <tr>
+                <td>Светодиод SMD 1608</td>
+                <td>D1</td>
+                <td style="text-align: center;">0,006</td>
+                <td style="text-align: center; font-weight: bold;">1</td>
+                <td style="text-align: center; font-weight: bold;">0,006</td>
+            </tr>
+            <tr>
+                <td>Диод импульсный DO-35</td>
+                <td>D2</td>
+                <td style="text-align: center;">0,130</td>
+                <td style="text-align: center; font-weight: bold;">1</td>
+                <td style="text-align: center; font-weight: bold;">0,130</td>
+            </tr>
+            <tr>
+                <td>ОУ TL082CN DIP-8</td>
+                <td>U1</td>
+                <td style="text-align: center;">1,000</td>
+                <td style="text-align: center; font-weight: bold;">1</td>
+                <td style="text-align: center; font-weight: bold;">1,000</td>
+            </tr>
+            <tr>
+                <td>Радиолампа 6Н1П</td>
+                <td>U2</td>
+                <td style="text-align: center;">15,000</td>
+                <td style="text-align: center; font-weight: bold;">1</td>
+                <td style="text-align: center; font-weight: bold;">15,000</td>
+            </tr>
+            <tr>
+                <td>Тумблер True-Bypass SW1</td>
+                <td>SW1_1, SW1_2</td>
+                <td style="text-align: center;">2,500</td>
+                <td style="text-align: center; font-weight: bold;">1</td>
+                <td style="text-align: center; font-weight: bold;">2,500</td>
+            </tr>
+            <tr>
+                <td>Подстроечный рез. JBR-3266W</td>
+                <td>RV1</td>
+                <td style="text-align: center;">0,500</td>
+                <td style="text-align: center; font-weight: bold;">1</td>
+                <td style="text-align: center; font-weight: bold;">0,500</td>
+            </tr>
+            <tr>
+                <td>Подстроечный рез. JBR-3006P</td>
+                <td>RV2, RV3</td>
+                <td style="text-align: center;">0,800</td>
+                <td style="text-align: center; font-weight: bold;">2</td>
+                <td style="text-align: center; font-weight: bold;">1,600</td>
+            </tr>
+            <tr>
+                <td>Подстроечный рез. JBR-3296W</td>
+                <td>RV4</td>
+                <td style="text-align: center;">0,700</td>
+                <td style="text-align: center; font-weight: bold;">1</td>
+                <td style="text-align: center; font-weight: bold;">0,700</td>
+            </tr>
+            <tr style="background-color: #f8fafc; border-top: 2px solid #006064;">
+                <td colspan="4" style="text-align: right; font-weight: bold; color: #006064; padding: 12px;">Итоговая масса смонтированных компонентов (М):</td>
+                <td style="text-align: center; font-weight: bold; color: #0f766e; background: #f0fdfa; padding: 12px;">30,246 г</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h3 class="section-title-3">Заключение по результатам механического анализа для внешних изменений</h3>
+    <div class="constructive-info" style="background: #f8fafc; padding: 20px; border-radius: 8px; border-left: 5px solid #0f766e; box-shadow: 0 4px 12px rgba(0,0,0,0.02); margin-top: 15px;">
+        <p style="color: #1e293b; line-height: 1.6; margin: 0; font-size: 0.95rem;">
+            <b>Вывод:</b> Расчётная собственная частота печатного узла составляет <b>$f_0 = 2\ 805 \text{ Гц}$</b>, что примерно в <b>14 раз</b> превышает нормативный порог в $200 \text{ Гц}$, установленный для радиоэлектронной аппаратуры данного класса.
+        </p>
+        <p style="color: #1e293b; line-height: 1.6; margin-top: 10px; margin-bottom: 0; font-size: 0.95rem;">
+            Печатный узел полностью выведен из зоны опасного механического резонанса при стандартных эксплуатационных воздействиях. Конструкция обладает избыточным запасом жесткости, ввиду чего введение дополнительных мер по амортизации и вибрационной защите платы (например, демпфирующих прокладок) <b>не требуется</b>.
+        </p>
+    </div>
+
+    <h2 class="table-subtitle" id="ip_protection" style="margin-top: 40px;">5.2. Степень защиты оболочки (IP)</h2>
+    <p>Степень защиты оболочки (корпуса) устройства от проникновения твердых предметов, пыли и воды определяется в соответствии с <b>ГОСТ 14254-2015 (IEC 60529)</b> при помощи международной маркировки IP (Ingress Protection Rating).</p>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 25px; margin-top: 20px; align-items: flex-start;">
+
+        <div style="flex: 1; min-width: 280px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); text-align: center;">
+            <div style="font-size: 3.5rem; font-weight: 800; color: #006064; letter-spacing: 2px; margin-bottom: 10px;">IP20</div>
+            <div style="border-top: 2px solid #006064; padding-top: 10px; text-align: left;">
+                <p style="margin: 5px 0; font-size: 0.95rem; color: #1e293b;"><b>Первая цифра (2):</b> Защита от твердых предметов диаметром $\ge 12,5 \text{ мм}$ (пальцы человека).</p>
+                <p style="margin: 5px 0; font-size: 0.95rem; color: #1e293b;"><b>Вторая цифра (0):</b> Защита от воздействия воды отсутствует.</p>
+            </div>
+        </div>
+
+        <div style="flex: 2; min-width: 300px;">
+            <div class="constructive-info" style="background: #ffffff; padding: 20px; border-radius: 8px; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px rgba(0,0,0,0.05); margin: 0;">
+                <h4 style="margin-top: 0; color: #006064; font-size: 1.1rem; border-bottom: 2px solid #006064; padding-bottom: 6px;">Анализ конструктивных отверстий корпуса:</h4>
+                <p style="color: #1e293b; font-size: 0.95rem; line-height: 1.5; margin-bottom: 12px;">
+                    Устройство размещается в прочном металлическом корпусе, обеспечивающем экранирование и общую механическую защиту. Для вывода органов управления и коммутации в оболочке предусмотрены следующие технологические отверстия:
+                </p>
+                <ul style="padding-left: 20px; color: #1e293b; line-height: 1.6; font-size: 0.95rem; margin-bottom: 15px;">
+                    <li>Входной аудиоразъём <b>IN</b> (Jack 6,35 мм) &mdash; диаметр отверстия $\approx 10 \text{ мм}$;</li>
+                    <li>Выходной аудиоразъём <b>OUT</b> (Jack 6,35 мм) &mdash; диаметр отверстия $\approx 10 \text{ мм}$;</li>
+                    <li>Разъём внешнего питания <b>12V</b> (DC barrel jack) &mdash; диаметр отверстия $\approx 8 \text{ мм}$;</li>
+                    <li>Ножной переключатель <b>True-Bypass SW1</b> &mdash; диаметр отверстия $\approx 10\text{--}12 \text{ мм}$;</li>
+                    <li>Оси регулировочных потенциометров &mdash; 4 отверстия диаметром по $7 \text{ мм}$.</li>
+                </ul>
+                <div style="padding: 12px; background: #f8fafc; border-radius: 6px; border: 1px dashed #cbd5e1; font-size: 0.9rem; color: #475569;">
+                    <b>Примечание:</b> Вакуумная радиолампа 6Н1П расположена полностью внутри корпуса и конструктивно наружу не выступает. Отдельные вентиляционные или сквозные отверстия под её установку в плоскости оболочки отсутствуют.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h3 class="section-title-3" style="margin-top: 25px;">Эксплуатационное заключение</h3>
+    <div class="constructive-info" style="background: #ffffff; padding: 20px; border-radius: 8px; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px rgba(0,0,0,0.05); margin-top: 15px;">
+        <ol style="padding-left: 20px; color: #1e293b; line-height: 1.6; margin: 0; font-size: 0.95rem;">
+            <li style="margin-bottom: 10px;">Максимальный диаметр сквозного технологического отверстия в металлической оболочке составляет <b>не более $12 \text{ мм}$</b> (зона установки кнопки SW1). Данное геометрическое значение строго меньше критического порога в $12,5 \text{ мм}$, что в соответствии с ГОСТ 14254-2015 гарантирует невозможность случайного проникновения пальцев человека внутрь корпуса к токоведущим частям. Это полностью обосновывает присвоение первой цифровой группы <b>«2»</b>.</li>
+            <li style="margin-bottom: 10px;">Ввиду того, что прибор спроектирован для применения исключительно в условиях закрытых, сухих и отапливаемых помещений (музыкальные студии, концертные площадки, домашняя практика), специализированная герметизация стыков и защита от попадания влаги в конструкцию не закладывались. Это обуславливает присвоение второй цифровой группы <b>«0»</b>.</li>
+            <li style="margin-bottom: 0;"><b>Ограничения по эксплуатации:</b> Изделие со степенью защиты <b>IP20</b> категорически запрещено использовать на открытом воздухе (на улице) во время выпадения атмосферных осадков, а также в помещениях с высоким уровнем относительной влажности воздуха во избежание образования конденсата, окисления контактов пайки или короткого замыкания в цепях питания.</li>
+        </ol>
+    </div>
+
+    <h2 class="table-subtitle" id="electrical_safety" style="margin-top: 40px;">5.3. Защита от поражения электрическим током</h2>
+    <p>Классификация электрооборудования по способу обеспечения защиты от поражения электрическим током регламентируется межгосударственным стандартом <b>ГОСТ МЭК 61140-2000</b>.</p>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 25px; margin-top: 20px; align-items: flex-start;">
+
+        <div style="flex: 1; min-width: 280px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); text-align: center;">
+            <div style="font-size: 2rem; font-weight: 800; color: #006064; text-transform: uppercase; margin-bottom: 10px; letter-spacing: 1px;">Класс III</div>
+            <div style="font-size: 0.9rem; color: #64748b; margin-bottom: 15px; font-weight: 500;">(Электробезопасность по ГОСТ МЭК 61140)</div>
+            <div style="border-top: 2px solid #006064; padding-top: 15px; text-align: left;">
+                <p style="margin: 5px 0; font-size: 0.95rem; color: #1e293b; line-height: 1.4;">
+                    Защита основана на питании от источника <b>БСНН</b> (безопасного сверхнизкого напряжения) и отсутствии возникновения напряжений выше безопасного.
+                </p>
+            </div>
+        </div>
+
+        <div style="flex: 2; min-width: 300px;">
+            <div class="constructive-info" style="background: #ffffff; padding: 20px; border-radius: 8px; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px rgba(0,0,0,0.05); margin: 0;">
+                <h4 style="margin-top: 0; color: #006064; font-size: 1.1rem; border-bottom: 2px solid #006064; padding-bottom: 6px;">Анализ уровней напряжений в схеме:</h4>
+                <p style="color: #1e293b; font-size: 0.95rem; line-height: 1.5; margin-bottom: 12px;">
+                    Конструкция лампового перегруза исключает интеграцию опасных сетевых потенциалов внутрь корпуса. Распределение рабочих напряжений выглядит следующим образом:
+                </p>
+                <ul style="padding-left: 20px; color: #1e293b; line-height: 1.6; font-size: 0.95rem; margin-bottom: 0;">
+                    <li><b>Входное напряжение питания:</b> Постоянный ток $12 \text{ В}$ от внешнего сетевого адаптера;</li>
+                    <li><b>Питание активных цепей (ОУ):</b> Постоянный ток $12 \text{ В}$;</li>
+                    <li><b>Цепь накала вакуумной ламы 6Н1П:</b> Постоянный ток $6,3 \text{ В}$ (полученный путем внутреннего понижения).</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <h3 class="section-title-3" style="margin-top: 25px;">Эксплуатационно-техническое обоснование</h3>
+    <div class="constructive-info" style="background: #ffffff; padding: 20px; border-radius: 8px; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px rgba(0,0,0,0.05); margin-top: 15px;">
+        <ol style="padding-left: 20px; color: #1e293b; line-height: 1.6; margin: 0; font-size: 0.95rem;">
+            <li style="margin-bottom: 10px;">Согласно требованиям ГОСТ МЭК 61140, порог безопасного сверхнизкого напряжения для цепей постоянного тока составляет <b>не более $120 \text{ В}$</b>. Максимальное внутреннее напряжение прибора ($12 \text{ В}$) меньше данного предела в 10 раз, что полностью исключает риски получения электрической травмы оператором (музыкантом) при любых режимах работы.</li>
+            <li style="margin-bottom: 0;"><b>Отсутствие дополнительных защитных мер:</b> Ввиду соответствия <b>Классу III</b>, для эксплуатации устройства конструктивно не требуются специальные защитные меры, такие как организация контура защитного заземления корпуса, зануление или проектирование усиленной (двойной) изоляции проводников. Устройство является полностью безопасным при тактильном контакте с любыми внутренними узлами в процессе обслуживания при снятой крышке.</li>
+        </ol>
+    </div>
+
+    <h2 class="table-subtitle" id="safe_operation" style="margin-top: 40px;">5.4. Условия безопасной эксплуатации</h2>
+    <p>Для обеспечения надежной работы лампового перегруза, предотвращения преждевременного выхода изделия из строя и защиты обслуживающего персонала (оператора) необходимо строго соблюдать установленные правила эксплуатации и хранения.</p>
+
+    <h3 class="section-title-3">Меры предосторожности при работе с устройством</h3>
+    <div class="safety-rules-list" style="display: flex; flex-direction: column; gap: 12px; margin-top: 15px;">
+
+        <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 12px 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.02); display: flex; align-items: flex-start; gap: 12px;">
+            <span style="background: #f0fdfa; color: #0f766e; font-weight: bold; border-radius: 50%; min-width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; font-size: 0.9rem;">1</span>
+            <p style="margin: 0; color: #1e293b; font-size: 0.95rem; line-height: 1.5;">
+                <b>Параметры питания:</b> Разрешается использовать только комплектный или полностью аналогичный внешний блок питания с выходным напряжением <b>$12\text{ В}$ постоянного тока (DC)</b>. Подключение источников питания с иными характеристиками (переменный ток, завышенное напряжение или обратная полярность) может мгновенно вывести компоненты схемы из строя.
+            </p>
+        </div>
+
+        <div style="background: #fff5f5; border: 1px solid #feb2b2; border-radius: 6px; padding: 12px 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.02); display: flex; align-items: flex-start; gap: 12px;">
+            <span style="background: #fff5f5; color: #e53e3e; font-weight: bold; border-radius: 50%; min-width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; font-size: 0.9rem; border: 1px solid #e53e3e;">!</span>
+            <p style="margin: 0; color: #2d3748; font-size: 0.95rem; line-height: 1.5;">
+                <b>Термическая опасность:</b> Категорически запрещается открывать защитный кожух (корпус) во время работы прибора. Стеклянный баллон вакуумной радиолампы 6Н1П интенсивно нагревается в процессе работы цепей накала и анода — прямое тактильное прикосновение к нему гарантированно вызывает <b>термический ожог кожи</b>.
+            </p>
+        </div>
+
+        <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 12px 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.02); display: flex; align-items: flex-start; gap: 12px;">
+            <span style="background: #f0fdfa; color: #0f766e; font-weight: bold; border-radius: 50%; min-width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; font-size: 0.9rem;">3</span>
+            <p style="margin: 0; color: #1e293b; font-size: 0.95rem; line-height: 1.5;">
+                <b>Климатические условия:</b> Эксплуатация устройства допускается исключительно в сухих закрытых помещениях при температуре окружающего воздуха <b>от $+5$ до $+40\ ^{\circ}\text{C}$</b>. Попадание любой токопроводящей жидкости или капель влаги внутрь корпуса влечет за собой риск необратимого короткого замыкания.
+            </p>
+        </div>
+
+        <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 12px 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.02); display: flex; align-items: flex-start; gap: 12px;">
+            <span style="background: #f0fdfa; color: #0f766e; font-weight: bold; border-radius: 50%; min-width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; font-size: 0.9rem;">4</span>
+            <p style="margin: 0; color: #1e293b; font-size: 0.95rem; line-height: 1.5;">
+                <b>Охлаждение после работы:</b> После отключения питания от сети необходимо выдержать технологическую паузу продолжительностью не менее <b>3–5 минут</b> перед снятием крышки корпуса. Стеклянный баллон лампы обладает тепловой инерцией и сохраняет высокую температуру некоторого времени после деактивации.
+            </p>
+        </div>
+
+        <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 12px 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.02); display: flex; align-items: flex-start; gap: 12px;">
+            <span style="background: #f0fdfa; color: #0f766e; font-weight: bold; border-radius: 50%; min-width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; font-size: 0.9rem;">5</span>
+            <p style="margin: 0; color: #1e293b; font-size: 0.95rem; line-height: 1.5;">
+                <b>Обслуживание и замена:</b> Проведение регламентных технических работ, чистку платы или плановую замену вакуумной радиолампы разрешается выполнять <b>строго при физически отключенном кабеле внешнего блока питания</b> и только после окончательного остывания всех внутренних узлов.
+            </p>
+        </div>
+
+    </div>
+
+    <h3 class="section-title-3" style="margin-top: 30px;">Правила хранения и консервации</h3>
+    <div class="constructive-info" style="background: #ffffff; padding: 22px; border-radius: 8px; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px rgba(0,0,0,0.05); margin-top: 15px;">
+        <p style="color: #1e293b; font-size: 0.95rem; line-height: 1.6; margin-top: 0; margin-bottom: 15px;">
+            При временном выводе лампового перегруза из эксплуатации или длительном складском хранении должны быть обеспечены следующие нормативные условия:
+        </p>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
+
+            <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 12px; text-align: center;">
+                <span style="font-size: 1.3rem; display: block; margin-bottom: 4px;">🌡️</span>
+                <span style="color: #475569; font-size: 0.85rem; display: block;">Температурный режим:</span>
+                <strong style="color: #006064; font-size: 1.1rem; display: block; margin-top: 2px;">от $+5$ до $+35\ ^{\circ}\text{C}$</strong>
+            </div>
+
+            <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 12px; text-align: center;">
+                <span style="font-size: 1.3rem; display: block; margin-bottom: 4px;">💧</span>
+                <span style="color: #475569; font-size: 0.85rem; display: block;">Относительная влажность:</span>
+                <strong style="color: #006064; font-size: 1.1rem; display: block; margin-top: 2px;">не более $75\ \%$</strong>
+            </div>
+
+            <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 12px; text-align: center;">
+                <span style="font-size: 1.3rem; display: block; margin-bottom: 4px;">☀️</span>
+                <span style="color: #475569; font-size: 0.85rem; display: block;">Защита от излучений:</span>
+                <strong style="color: #ae5700; font-size: 0.95rem; display: block; margin-top: 4px; font-weight: 600;">Без прямых лучей солнца</strong>
+            </div>
+
+        </div>
+
+        <div style="margin-top: 15px; padding: 12px; background: #fff9db; border-left: 4px solid #fab005; border-radius: 4px; color: #664d03; font-size: 0.95rem; line-height: 1.5; margin-bottom: 0;">
+            <strong>Запрещающий фактор:</strong> Не допускается совместное хранение устройства в одном помещении с химически активными веществами, кислотами, щелочами или летучими растворителями, испарения которых могут вызвать ускоренную коррозию дорожек печатного узла и контактных групп разъемов.
+        </div>
+    </div>
+
+    <h2 class="table-subtitle" id="tech_troubles" style="margin-top: 40px;">5.5. Возможные технические неисправности и методы их устранения</h2>
+    <p>В процессе длительной эксплуатации лампового перегруза или при нарушении режимов работы могут возникнуть технические неисправности. В таблице ниже приведен перечень наиболее вероятных неполадок и регламентированные пути их самостоятельного или сервисного устранения.</p>
+
+    <div class="table-responsive" style="margin-top: 20px; margin-bottom: 25px;">
+        <table class="components-table">
+            <thead>
+            <tr>
+                <th style="width: 25%;">Наименование неисправности</th>
+                <th style="width: 35%;">Вероятная причина</th>
+                <th style="width: 40%;">Метод устранения (путь решения)</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td style="font-weight: bold; color: #1e293b;">Прибор не включается, светодиод индикации (D1) не горит</td>
+                <td>
+                    1. Отсутствует напряжение в сети переменного тока.<br>
+                    2. Неисправен или не подключен внешний блок питания 12 В.<br>
+                    3. Повреждение разъема питания DC barrel jack на корпусе.
+                </td>
+                <td>
+                    1. Проверить наличие напряжения в розетке.<br>
+                    2. Проверить надежность подключения адаптера. При необходимости заменить внешний БП на заведомо исправный с параметрами 12 В DC.<br>
+                    3. Проверить целостность пайки контактов разъема питания на плате.
+                </td>
+            </tr>
+            <tr>
+                <td style="font-weight: bold; color: #1e293b;">Светодиод горит, лампа не светится, звук отсутствует</td>
+                <td>
+                    1. Нарушен контакт в цепи накала радиолампы 6Н1П.<br>
+                    2. Перегорание нити накала вакуумной лампы U2.
+                </td>
+                <td>
+                    1. Отключить питание, извлечь ламы из панели и повторно плотно установить ее до упора для восстановления контакта.<br>
+                    2. Произвести плановую замену радиолампы 6Н1П на новую.
+                </td>
+            </tr>
+            <tr>
+                <td style="font-weight: bold; color: #1e293b;">Сильный постоянный гул (фон) в звуковом тракте</td>
+                <td>
+                    1. Использование некачественного или неэкранированного гитарного кабеля.<br>
+                    2. Высокие пульсации («шум») неоригинального внешнего блока питания.<br>
+                    3. Нарушение целостности заземления металлического корпуса устройства.
+                </td>
+                <td>
+                    1. Заменить инструментальные кабели на качественные экранированные провода.<br>
+                    2. Заменить блок питания на стабилизированный источник с хорошей фильтрацией выходного напряжения.<br>
+                    3. Проверить надежность механического контакта «земли» аудиоразъемов IN/OUT с корпусом.
+                </td>
+            </tr>
+            <tr>
+                <td style="font-weight: bold; color: #1e293b;">Звук прерывается или сопровождается сильным треском при вращении ручек</td>
+                <td>
+                    Загрязнение или естественный износ резистивного слоя регулировочных потенциометров RV1–RV4.
+                </td>
+                <td>
+                    1. Нанести специализированный очиститель контактов (например, спрей типа Контакт-60) внутрь корпуса потенциометра через технологическое отверстие и повращать шток.<br>
+                    2. В случае сильного износа заменить неисправный потенциометр.
+                </td>
+            </tr>
+            <tr>
+                <td style="font-weight: bold; color: #1e293b;">Звук стал тихим, глухим или искажается нехарактерным образом («песок»)</td>
+                <td>
+                    1. Естественная потеря эмиссии катода (старение) радиолампы 6Н1П.<br>
+                    2. Выход из строя операционного усилителя TL082 (U1) вследствие статического разряда.
+                </td>
+                <td>
+                    1. Произвести замену вакуумной лампы U2.<br>
+                    2. При сохранении дефекта отключить питание, аккуратно извлечь микросхему U1 из DIP-панели и заменить ее на новую исправную микросхему TL082.
+                </td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div style="padding: 12px; background: #f8fafc; border-radius: 6px; border: 1px dashed #cbd5e1; font-size: 0.9rem; color: #475569; margin-top: 15px;">
+        <b>Внимание!</b> Если приведенные методы не привели к устранению неисправности, дальнейший самостоятельный ремонт устройства не рекомендуется. Изделие следует передать в специализированную мастерскую для комплексной диагностики печатного узла с использованием осциллографа и мультиметра.
+    </div>
+
+</article>

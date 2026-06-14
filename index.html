@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>ИЭТР АПР</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']]
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div class="container">
+    <nav class="sidebar">
+
+        <div class="sidebar-title" style="padding: 10px 10px 15px 10px; text-align: center;">
+            <h2 style="color: #006064; font-size: 1.3rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; margin: 0; border-bottom: 2px solid #006064; padding-bottom: 15px; line-height: 1.4;">
+                <a href="#" onclick="loadPage('pages/0.html')" style="text-decoration: none; color: inherit;">ИЭТР — Ламповый перегруз</a>
+            </h2>
+        </div>
+
+        <ul>
+            <li>
+                <a href="#" onclick="loadPage('pages/0.html')">Информативная справка</a>
+                <ul class="submenu">
+                    <li><a href="#" onclick="loadPageAndScroll('pages/0.html', 'dev_team')">&bull; Сведения об разработчиках</a></li>
+                    <li><a href="#" onclick="loadPageAndScroll('pages/0.html', 'academic_guidance')">&bull; Академическое руководство</a></li>
+                    <li><a href="#" onclick="loadPageAndScroll('pages/0.html', 'info_sources')">&bull; Информационные источники и ссылки</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#" onclick="loadPage('pages/1.html')">1. Общие сведения</a>
+                <ul class="submenu">
+                    <li><a href="#" onclick="loadPageAndScroll('pages/1.html', 'brief-desc')">&bull; Краткое описание</a></li>
+                    <li><a href="#" onclick="loadPageAndScroll('pages/1.html', 'tech-desc')">&bull; Техническое описание</a></li>
+                    <li><a href="#" onclick="loadPageAndScroll('pages/1.html', 'operating-cond')">&bull; Условия эксплуатации</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#" onclick="loadPage('pages/2.html')">2. Состав изделия</a>
+                <ul class="submenu">
+                    <li><a href="#" onclick="loadPageAndScroll('pages/2.html', 'elements-list')">&bull; Перечень элементов</a></li>
+                    <li><a href="#" onclick="loadPageAndScroll('pages/2.html', 'constructive-info')">&bull; Конструктивный состав</a></li>
+                    <li><a href="#" onclick="loadPageAndScroll('pages/2.html', 'standardization-metrics')">&bull; Показатели стандартизации</a></li>
+                </ul>
+            </li>
+            <li><a href="#" onclick="loadPage('pages/3.html')">3. Техническая характеристика</a>
+                <ul class="submenu">
+                    <li><a href="#" onclick="loadPageAndScroll('pages/3.html', 'pokazat_nadejn')">&bull; Показатели надёжности</a></li>
+                    <li><a href="#" onclick="loadPageAndScroll('pages/3.html', 'meh_test')">&bull; Результаты механического моделирования</a></li>
+                    <li><a href="#" onclick="loadPageAndScroll('pages/3.html', 'teplo_test')">&bull; Результаты теплового моделирования</a></li>
+                    <li><a href="#" onclick="loadPageAndScroll('pages/3.html', 'shema_electr')">&bull; Схема электрическая принципиальная</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#" onclick="loadPage('pages/4.html')">4. Сборка и монтаж</a>
+                <ul class="submenu">
+                    <li><a href="#" onclick="loadPageAndScroll('pages/4.html', 'tech_assembly')">&bull; Технологическая сборка</a></li>
+                    <li><a href="#" onclick="loadPageAndScroll('pages/4.html', 'route_card')">&bull; Маршрутная карта</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#" onclick="loadPage('pages/5.html')">5. Меры безопасности</a>
+                <ul class="submenu">
+                    <li><a href="#" onclick="loadPageAndScroll('pages/5.html', 'vnesh_zasch')">&bull; Защита от внешних воздействий</a></li>
+                    <li><a href="#" onclick="loadPageAndScroll('pages/5.html', 'ip_protection')">&bull; Степень защиты оболочки (IP)</a></li>
+                    <li><a href="#" onclick="loadPageAndScroll('pages/5.html', 'electrical_safety')">&bull; Защита от поражения током</a></li>
+                    <li><a href="#" onclick="loadPageAndScroll('pages/5.html', 'safe_operation')">&bull; Условия безопасной эксплуатации</a></li>
+                    <li><a href="#" onclick="loadPageAndScroll('pages/5.html', 'tech_troubles')">&bull; Возможные неисправности</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#" onclick="loadPage('pages/6.html')">6. Экономический расчёт</a>
+                <ul class="submenu">
+                    <li><a href="#" onclick="loadPageAndScroll('pages/6.html', 'econ_base')">&bull; Стоимость элементной базы</a></li>
+                    <li><a href="#" onclick="loadPageAndScroll('pages/6.html', 'econ_work')">&bull; Затраты на разработку</a></li>
+                    <li><a href="#" onclick="loadPageAndScroll('pages/6.html', 'econ_total')">&bull; Себестоимость и окупаемость</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+    <main id="content">
+        <h1>Добро пожаловать в ИЭТР АПР</h1>
+        <p>Выберите раздел в меню слева.</p>
+    </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<article class="economic-analysis">
+    <h1>6. Экономический расчёт</h1>
+
+
+    <p>Расчёт себестоимости проекта выполняется с целью оценки затрат на разработку и изготовление устройства. В рамках данного этапа определяется стоимость используемой элементной базы, оригинальных составных частей изделия, а также трудозатраты на выполнение этапов проектирования, моделирования и сборки устройства.</p>
+
+    <div class="constructive-info" style="background: #ffffff; padding: 20px; border-radius: 8px; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px rgba(0,0,0,0.05); margin-bottom: 25px;">
+        <h4 style="margin-top: 0; color: #006064; font-size: 1.1rem; border-bottom: 2px solid #006064; padding-bottom: 6px;">Общие сведения о проекте:</h4>
+        <ul style="padding-left: 20px; color: #1e293b; line-height: 1.6; margin: 5px 0 0 0; font-size: 0.95rem;">
+            <li><b>Полное наименование разработки:</b> Ламповая педаль перегруза для электрогитары.</li>
+            <li><b>Краткое наименование:</b> Педаль перегруза.</li>
+            <li><b>Источники и порядок финансирования:</b> Финансирование осуществляется разработчиками самостоятельно. Внешние источники финансирования отсутствуют.</li>
+            <li><b>Порядок предъявления результатов:</b> Работы выполняются поэтапно в соответствии с календарным планом проекта. По завершении каждого этапа оформляется техническая документация, включающая результаты моделирования, расчётов, проектирования печатной платы и испытаний.</li>
+        </ul>
+    </div>
+
+    <!-- ТАБЛИЦА 1: ЭЛЕМЕНТНАЯ БАЗА -->
+    <h2 class="table-subtitle" id="econ_base">6.1. Расчёт стоимости элементной базы</h2>
+    <p>Стоимость покупных электрорадиоизделий (ЭРИ), конструктивных элементов и материалов для сборки опытного образца педали сведена в Таблицу 6.1.</p>
+
+    <div class="table-responsive" style="margin-bottom: 30px;">
+        <table class="components-table" style="font-size: 0.9rem;">
+            <thead>
+            <tr>
+                <th>Группа элементов</th>
+                <th>Элементы (схема)</th>
+                <th style="text-align: center;">Цена, руб.</th>
+                <th style="text-align: center;">Кол-во, шт.</th>
+                <th style="text-align: center;">Стоимость, руб.</th>
+                <th>Примечание / Ссылка</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr><td>Резисторы</td><td>R1, R5</td><td style="text-align: center;">3</td><td style="text-align: center;">2</td><td style="text-align: center; font-weight: bold;">6</td><td>Резистор 1 МОм</td></tr>
+            <tr><td>Резисторы</td><td>R2, R6, R7, R12</td><td style="text-align: center;">3</td><td style="text-align: center;">4</td><td style="text-align: center; font-weight: bold;">12</td><td>Резистор 10 кОм</td></tr>
+            <tr><td>Резисторы</td><td>R3, R4</td><td style="text-align: center;">3</td><td style="text-align: center;">2</td><td style="text-align: center; font-weight: bold;">6</td><td>Резистор 680 Ом</td></tr>
+            <tr><td>Резисторы</td><td>R8, R9, R13</td><td style="text-align: center;">3</td><td style="text-align: center;">3</td><td style="text-align: center; font-weight: bold;">9</td><td>Резистор 22 кОм</td></tr>
+            <tr><td>Резисторы</td><td>R14</td><td style="text-align: center;">3</td><td style="text-align: center;">1</td><td style="text-align: center; font-weight: bold;">3</td><td>Резистор 2.2 кОм</td></tr>
+            <tr><td>Резисторы</td><td>R16</td><td style="text-align: center;">3</td><td style="text-align: center;">1</td><td style="text-align: center; font-weight: bold;">3</td><td>Резистор 20 Ом</td></tr>
+            <tr><td>Резисторы</td><td>R17, R18</td><td style="text-align: center;">3</td><td style="text-align: center;">2</td><td style="text-align: center; font-weight: bold;">6</td><td>Резистор 4.7 кОм</td></tr>
+            <tr><td>Резисторы</td><td>R10</td><td style="text-align: center;">4</td><td style="text-align: center;">1</td><td style="text-align: center; font-weight: bold;">4</td><td>Резистор 3 кОм</td></tr>
+            <tr><td>Резисторы</td><td>R11</td><td style="text-align: center;">13</td><td style="text-align: center;">1</td><td style="text-align: center; font-weight: bold;">13</td><td>Резистор 1 кОм</td></tr>
+            <tr><td>Резисторы</td><td>R15</td><td style="text-align: center;">10</td><td style="text-align: center;">1</td><td style="text-align: center; font-weight: bold;">10</td><td>Резистор 500 кОм</td></tr>
+            <tr><td>Конденсаторы</td><td>C1, C5, С6, С7, С10</td><td style="text-align: center;">3</td><td style="text-align: center;">5</td><td style="text-align: center; font-weight: bold;">15</td><td>Конденсатор 47 нФ</td></tr>
+            <tr><td>Конденсаторы</td><td>C2</td><td style="text-align: center;">8</td><td style="text-align: center;">1</td><td style="text-align: center; font-weight: bold;">8</td><td>Конденсатор 10 мкФ</td></tr>
+            <tr><td>Конденсаторы</td><td>C3</td><td style="text-align: center;">3</td><td style="text-align: center;">1</td><td style="text-align: center; font-weight: bold;">3</td><td>Конденсатор 120 пФ</td></tr>
+            <tr><td>Конденсаторы</td><td>С4, С9</td><td style="text-align: center;">3</td><td style="text-align: center;">2</td><td style="text-align: center; font-weight: bold;">6</td><td>Конденсатор 100 нФ</td></tr>
+            <tr><td>Конденсаторы</td><td>C8</td><td style="text-align: center;">6</td><td style="text-align: center;">1</td><td style="text-align: center; font-weight: bold;">6</td><td>Конденсатор 3.3 нФ</td></tr>
+            <tr><td>Конденсаторы</td><td>С11, С12</td><td style="text-align: center;">36</td><td style="text-align: center;">2</td><td style="text-align: center; font-weight: bold;">72</td><td>Конденсатор 1000 мкФ</td></tr>
+            <tr><td>Диоды</td><td>D1</td><td style="text-align: center;">8</td><td style="text-align: center;">1</td><td style="text-align: center; font-weight: bold;">8</td><td>Светодиод индикации</td></tr>
+            <tr><td>Диоды</td><td>D2</td><td style="text-align: center;">3</td><td style="text-align: center;">1</td><td style="text-align: center; font-weight: bold;">3</td><td>Диод 1N4148</td></tr>
+            <tr><td>Операционный усилитель</td><td>U1:A, U1:B</td><td style="text-align: center;">110</td><td style="text-align: center;">2</td><td style="text-align: center; font-weight: bold;">220</td><td>TL082CN микросхема</td></tr>
+            <tr><td>Радиолампа</td><td>U1 (U2)</td><td style="text-align: center;">270</td><td style="text-align: center;">1</td><td style="text-align: center; font-weight: bold;">270</td><td>Двойной триод 6Н1П</td></tr>
+            <tr><td>Переключатель</td><td>SW1</td><td style="text-align: center;">30</td><td style="text-align: center;">1</td><td style="text-align: center; font-weight: bold;">30</td><td>Микротумблер обхода</td></tr>
+            <tr><td>Подстроечные резисторы</td><td>RV1</td><td style="text-align: center;">44</td><td style="text-align: center;">1</td><td style="text-align: center; font-weight: bold;">44</td><td>Потенциометр 1 МОм</td></tr>
+            <tr><td>Подстроечные резисторы</td><td>RV2, RV3</td><td style="text-align: center;">37</td><td style="text-align: center;">2</td><td style="text-align: center; font-weight: bold;">74</td><td>Потенциометр 100 кОм</td></tr>
+            <tr><td>Подстроечные резисторы</td><td>RV4</td><td style="text-align: center;">32</td><td style="text-align: center;">1</td><td style="text-align: center; font-weight: bold;">32</td><td>Потенциометр 500 кОм</td></tr>
+            <tr><td>Печатная плата</td><td>PCB</td><td style="text-align: center;">700</td><td style="text-align: center;">1</td><td style="text-align: center; font-weight: bold;">700</td><td>Заказ производства платы по Gerber</td></tr>
+            <tr><td>Корпус + Крышка</td><td>BOX</td><td style="text-align: center;">1200</td><td style="text-align: center;">1</td><td style="text-align: center; font-weight: bold;">1200</td><td>Металлическая оболочка педали</td></tr>
+            <tr><td>Ручки потенциометров</td><td>—</td><td style="text-align: center;">90</td><td style="text-align: center;">4</td><td style="text-align: center; font-weight: bold;">360</td><td>Пластик / Металл</td></tr>
+            <tr><td>Крепёжные элементы</td><td>—</td><td style="text-align: center;">80</td><td style="text-align: center;">4</td><td style="text-align: center; font-weight: bold;">320</td><td>Стойки, винты, гайки</td></tr>
+            <!-- ИТОГОВАЯ СТРОКА -->
+            <tr style="background: #f0fdfa; border-top: 2px solid #006064;">
+                <td colspan="4" style="text-align: right; font-weight: bold; color: #006064; padding: 10px;">Итого стоимость компонентной базы:</td>
+                <td colspan="2" style="text-align: left; font-weight: bold; color: #0f766e; padding: 10px; font-size: 1.05rem;">3 200 руб.</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+    <p style="color: #475569; font-style: italic; font-size: 0.9rem; margin-top: -15px;">Полученная стоимость соответствует категории малосерийных музыкальных электронных устройств и является приемлемой для изготовления опытного образца педали перегруза.</p>
+
+    <!-- ТАБЛИЦА 2: ТРУДОЗАТРАТЫ -->
+    <h2 class="table-subtitle" id="econ_work" style="margin-top: 40px;">6.2. Расчёт затрат на разработку</h2>
+    <p>Помимо стоимости компонентной базы, необходимо учитывать затраты на проектирование. Для этого проведена оценка времени на каждый этап проекта. При расчёте принята условная часовая ставка инженера-разработчика: <b>$300\text{ руб./час}$</b>.</p>
+
+    <div class="table-responsive" style="margin-bottom: 30px;">
+        <table class="components-table">
+            <thead>
+            <tr>
+                <th>Вид выполняемой научно-исследовательской и конструкторской работы</th>
+                <th style="text-align: center; width: 25%;">Время работы, часы</th>
+                <th style="text-align: center; width: 25%;">Стоимость этапа, руб.</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr><td>Разработка технического задания</td><td style="text-align: center;">5</td><td style="text-align: center; font-weight: bold;">1 500</td></tr>
+            <tr><td>Анализ аналогов и схемотехники</td><td style="text-align: center;">6</td><td style="text-align: center; font-weight: bold;">1 800</td></tr>
+            <tr><td>Схемотехническое моделирование</td><td style="text-align: center;">10</td><td style="text-align: center; font-weight: bold;">3 000</td></tr>
+            <tr><td>Подбор элементной базы</td><td style="text-align: center;">5</td><td style="text-align: center; font-weight: bold;">1 500</td></tr>
+            <tr><td>Проверка коэффициентов нагрузки элементов</td><td style="text-align: center;">4</td><td style="text-align: center; font-weight: bold;">1 200</td></tr>
+            <tr><td>Проектирование печатной платы</td><td style="text-align: center;">8</td><td style="text-align: center; font-weight: bold;">2 400</td></tr>
+            <tr><td>3D-моделирование корпуса</td><td style="text-align: center;">5</td><td style="text-align: center; font-weight: bold;">1 500</td></tr>
+            <tr><td>Тепловой анализ</td><td style="text-align: center;">4</td><td style="text-align: center; font-weight: bold;">1 200</td></tr>
+            <tr><td>Исследование надежности</td><td style="text-align: center;">5</td><td style="text-align: center; font-weight: bold;">1 500</td></tr>
+            <tr><td>Исследование безопасности</td><td style="text-align: center;">4</td><td style="text-align: center; font-weight: bold;">1 200</td></tr>
+            <tr><td>Подготовка технологической документации</td><td style="text-align: center;">5</td><td style="text-align: center; font-weight: bold;">1 500</td></tr>
+            <tr><td>Разработка сборочного чертежа</td><td style="text-align: center;">4</td><td style="text-align: center; font-weight: bold;">1 200</td></tr>
+            <tr><td>Монтаж и пайка устройства</td><td style="text-align: center;">8</td><td style="text-align: center; font-weight: bold;">2 400</td></tr>
+            <tr><td>Тестирование и отладка</td><td style="text-align: center;">7</td><td style="text-align: center; font-weight: bold;">2 100</td></tr>
+            <tr><td>Подготовка отчётной документации</td><td style="text-align: center;">6</td><td style="text-align: center; font-weight: bold;">1 800</td></tr>
+            <tr><td>Подготовка презентации проекта</td><td style="text-align: center;">3</td><td style="text-align: center; font-weight: bold;">900</td></tr>
+            <!-- ИТОГОВАЯ СТРОКА -->
+            <tr style="background: #f0fdfa; border-top: 2px solid #006064;">
+                <td style="text-align: right; font-weight: bold; color: #006064; padding: 10px;">Итого полные затраты на разработку (НИОКР):</td>
+                <td style="text-align: center; font-weight: bold; color: #0f766e; padding: 10px;">93 часа</td>
+                <td style="text-align: center; font-weight: bold; color: #0f766e; padding: 10px; font-size: 1.05rem;">25 200 руб.</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ИТОГ ПРОТОТИПА -->
+    <div style="background: #fff9db; border-left: 4px solid #fab005; padding: 15px; border-radius: 4px; margin-bottom: 35px; color: #664d03; font-size: 0.95rem;">
+        <b>Стоимость прототипа:</b> Суммарная стоимость разработки и сборки единичного опытного образца составляет: <br>
+        $$\text{Общие затраты} = \text{Компоненты (3200 руб.)} + \text{НИОКР (25200 руб.)} = 28\ 400\text{ руб.}$$
+        Наибольшая часть затрат связана с выполнением проектных, моделирующих и конструкторских работ, что характерно для единичного опытного образца аудиоэлектронного устройства. При промышленном производстве эта статья расходов распределится на партию продукции.
+    </div>
+
+    <!-- СЕБЕСТОИМОСТЬ И ОКУПАЕМОСТЬ -->
+    <h2 class="table-subtitle" id="econ_total">6.3. Экономическая эффективность и окупаемость</h2>
+    <p>Для оценки перспектив запуска мелкосерийного производства выполнен расчёт коммерческих показателей одной единицы товара.</p>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 15px;">
+
+        <!-- Карточка Себестоимость -->
+        <div style="flex: 1; min-width: 230px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 15px; box-shadow: 0 4px 6px rgba(0,0,0,0.02); border-top: 4px solid #0284c7;">
+            <span style="color: #64748b; font-size: 0.85rem; display: block; text-transform: uppercase; font-weight: bold;">Себестоимость 1 шт.</span>
+            <span style="font-size: 1.6rem; font-weight: 800; color: #0369a1; display: block; margin: 5px 0;">5 600 руб.</span>
+            <p style="margin: 0; font-size: 0.85rem; color: #475569; line-height: 1.3;">Включает цену ЭРИ (3200 руб.) и оплату труда сборщика по монтажу/пайке (2400 руб.).</p>
+        </div>
+
+        <!-- Карточка Рыночная цена -->
+        <div style="flex: 1; min-width: 230px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 15px; box-shadow: 0 4px 6px rgba(0,0,0,0.02); border-top: 4px solid #16a34a;">
+            <span style="color: #64748b; font-size: 0.85rem; display: block; text-transform: uppercase; font-weight: bold;">Отпускная цена</span>
+            <span style="font-size: 1.6rem; font-weight: 800; color: #15803d; display: block; margin: 5px 0;">8 000 руб.</span>
+            <p style="margin: 0; font-size: 0.85rem; color: #475569; line-height: 1.3;">Установленная прогнозируемая рыночная стоимость устройства для конечных потребителей.</p>
+        </div>
+
+        <!-- Карточка Прибыль -->
+        <div style="flex: 1; min-width: 230px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 15px; box-shadow: 0 4px 6px rgba(0,0,0,0.02); border-top: 4px solid #0f766e;">
+            <span style="color: #64748b; font-size: 0.85rem; display: block; text-transform: uppercase; font-weight: bold;">Маржинальная прибыль</span>
+            <span style="font-size: 1.6rem; font-weight: 800; color: #0d9488; display: block; margin: 5px 0;">2 400 руб.</span>
+            <p style="margin: 0; font-size: 0.85rem; color: #475569; line-height: 1.3;">Чистый доход от реализации одной педали перегруза: $8000 - 5600 = 2400\text{ руб.}$.</p>
+        </div>
+
+    </div>
+
+    <!-- ТОЧКА БЕЗУБЫТОЧНОСТИ -->
+    <h3 class="section-title-3" style="margin-top: 30px;">Расчёт точки безубыточности (Окупаемость)</h3>
+    <div class="constructive-info" style="background: #f0fdfa; padding: 20px; border-radius: 8px; border: 1px solid #99f6e4; box-shadow: 0 4px 12px rgba(0,0,0,0.02); margin-top: 15px;">
+        <p style="color: #1e293b; font-size: 0.95rem; line-height: 1.6; margin: 0;">
+            Общий объем вложений в научно-исследовательский этап и проектирование составляет <b>$25\ 200\text{ руб.}$</b> Количество готовых изделий, необходимое для полной компенсации стартовых затрат на разработку, рассчитывается по формуле:
+            $$\text{Окупаемость} = \frac{\text{Затраты на проектирование}}{\text{Прибыль с единицы}} = \frac{25\ 200}{2\ 400} = 10,5\text{ шт.}$$
+        </p>
+        <p style="color: #1e293b; font-size: 0.95rem; line-height: 1.6; margin-top: 12px; margin-bottom: 0;">
+            Учитывая неделимость физической готовой продукции, для полной финансовой окупаемости стартовых вложений проекта потребуется реализовать не менее <b>11 педалей перегруза</b>.
+        </p>
+        <div style="margin-top: 15px; padding: 10px; background: #ffffff; border-radius: 4px; border-left: 4px solid #0d9488; font-size: 0.9rem; color: #115e59; font-weight: 500; margin-bottom: 0;">
+            📊 <b>Вывод:</b> После успешной продажи одиннадцати приборов затраты на разработку полностью компенсируются, а двенадцатое и последующие устройства будут приносить предприятию стабильную чистую прибыль. Полученный экономический результат доказывает инвестиционную привлекательность проекта и коммерческую перспективность организации мелкосерийного выпуска музыкального оборудования.
+        </div>
+    </div>
+</article>

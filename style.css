@@ -1,0 +1,269 @@
+/* ==========================================================================
+   1. СБРОС СТИЛЕЙ И ОБЩИЕ НАСТРОЙКИ
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333333;
+    line-height: 1.5;
+}
+
+/* ==========================================================================
+   2. СЕТКА ИНТЕРФЕЙСА: СТРОГО СЛЕВА НАПРАВО (БЕЗ ПЕРЕНОСА)
+   ========================================================================== */
+.container {
+    display: flex;
+    flex-direction: row; /* Строго в ряд: меню слева, контент справа */
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* Левая колонка — Ваше оглавление */
+.sidebar {
+    width: 280px;
+    min-width: 280px;
+    background: #ffffff;
+    border-right: 1px solid #e2e8f0;
+    padding: 25px 15px;
+    position: sticky; /* Меню стоит на месте, пока контент справа скроллится */
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+/* Правая колонка — Рабочая зона (блок main с id="content") */
+#content {
+    flex-grow: 1; /* Занимает ВСЕ оставшееся пространство справа */
+    padding: 40px;
+    background-color: #f8fafc;
+    overflow-x: hidden;
+}
+
+/* Заголовки страниц внутри контента */
+#content h1 {
+    font-size: 2rem;
+    color: #004d40;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+#content p {
+    color: #64748b;
+    font-size: 1rem;
+    margin-bottom: 25px;
+}
+
+/* ==========================================================================
+   3. КРАСИВОЕ СТИЛЬНОЕ МЕНЮ И ПОДМЕНЮ (ПОДСВЕТКА HOVER)
+   ========================================================================== */
+.sidebar h2 {
+    font-size: 1.2rem;
+    color: #004d40;
+    margin-bottom: 15px;
+    padding-left: 10px;
+    border-left: 4px solid #006064;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar li {
+    margin-bottom: 5px;
+}
+
+/* Основные ссылки оглавления */
+.sidebar a {
+    display: block;
+    padding: 8px 12px;
+    color: #2c3e50;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    border-radius: 6px;
+    border-left: 3px solid transparent;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Красивый эффект подсветки при наведении */
+.sidebar a:hover {
+    background-color: #e0f2f1;
+    color: #006064;
+    border-left-color: #00bcd4;
+    padding-left: 18px;
+}
+
+/* Стили для вложенного подменю (submenu) */
+.sidebar .submenu {
+    margin-top: 4px;
+    margin-left: 15px;
+    border-left: 1px dashed #cbd5e1;
+    padding-left: 5px;
+}
+
+.sidebar .submenu a {
+    font-size: 0.88rem;
+    color: #64748b;
+    padding: 5px 10px;
+}
+
+.sidebar .submenu a:hover {
+    background-color: #f0fdfa;
+    color: #006064;
+    padding-left: 14px;
+}
+
+/* ==========================================================================
+   4. ТЕХНИЧЕСКАЯ ТАБЛИЦА С ЧЕТКИМ РАЗДЕЛЕНИЕМ ГРУПП
+   ========================================================================== */
+.table-responsive {
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border: 1px solid #b2dfdb; /* Сделали внешнюю рамку под цвет таблицы */
+    background: #ffffff;
+}
+
+.components-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Базовые размеры для больших экранов */
+.components-table th {
+    background: #006064;
+    color: #ffffff;
+    text-align: left;
+    padding: 12px 14px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border: 1px solid #004d40;
+    white-space: nowrap;
+}
+
+/* Обычные ячейки с данными */
+.components-table td {
+    padding: 10px 14px;
+    border: 1px solid #e2e8f0;
+    color: #1e293b;
+    font-size: 0.9rem;
+    vertical-align: middle;
+}
+
+/* Объединенная ячейка групп (Резисторы, Конденсаторы) */
+.group-cell {
+    background: #f0fafd !important;
+    font-weight: bold;
+    color: #006064;
+    text-align: center;
+    border-right: 2.5px solid #00bcd4 !important; /* Утолщенная бирюзовая линия справа от названия группы */
+    border-bottom: 2.5px solid #00838f !important; /* Жирная нижняя линия под ячейкой названия группы */
+}
+
+/* ГЛАВНЫЙ СЕКРЕТ РАЗДЕЛЕНИЯ:
+   Ищем первую строку новой группы (которая идет сразу ПОСЛЕ окончания rowspan предыдущей группы).
+   Поскольку браузер считает строки подряд, мы задаем жирную верхнюю границу для строк,
+   где начинаются новые категории.
+*/
+.components-table tbody tr:nth-child(1) td {
+    /* Верхняя линия для самой первой строки (Резисторы) */
+    border-top: 2.5px solid #00838f;
+}
+
+.components-table tbody tr:nth-child(19) td, /* Первая строка Конденсаторов (C1) */
+.components-table tbody tr:nth-child(31) td, /* Первая строка Диодов (D1) */
+.components-table tbody tr:nth-child(33) td, /* Первая строка ОУ (U1:A) */
+.components-table tbody tr:nth-child(35) td, /* Первая строка Радиоламп (U1) */
+.components-table tbody tr:nth-child(36) td, /* Первая строка Переключателей (SW1) */
+.components-table tbody tr:nth-child(37) td  /* Первая строка Подстроечных резисторов (RV1) */ {
+    border-top: 2.5px solid #00838f !important; /* Четкая темно-бирюзовая разделительная линия между компонентами */
+}
+
+/* Зебра */
+.components-table tbody tr:nth-child(even) td:not(.group-cell) {
+    background: #f8fafc;
+}
+
+/* Ховер на строки таблицы */
+.components-table tbody tr:hover td:not(.group-cell) {
+    background: #eef9f9;
+}
+
+/* Теги-кнопки ссылок ChipDip */
+.comp-link {
+    color: #00838f;
+    text-decoration: none;
+    font-weight: bold;
+    background: #e0f7fa;
+    padding: 4px 10px;
+    border-radius: 4px;
+    border: 1px dashed #00bcd4;
+    transition: all 0.2s ease;
+    display: inline-block;
+    min-width: 55px;
+    text-align: center;
+}
+
+.comp-link:hover {
+    background: #00bcd4;
+    color: #ffffff;
+    border-style: solid;
+    box-shadow: 0 2px 6px rgba(0, 188, 212, 0.3);
+    transform: translateY(-1px);
+}
+
+/* ==========================================================================
+   5. АВТОМАТИЧЕСКОЕ УМЕНЬШЕНИЕ ШРИФТОВ ДЛЯ ПРЕДОТВРАЩЕНИЯ СЛОМА СТРУКТУРЫ
+   ========================================================================== */
+@media (max-width: 1400px) {
+    #content {
+        padding: 30px 20px;
+    }
+    .components-table th {
+        padding: 10px 12px;
+        font-size: 0.85rem;
+    }
+    .components-table td {
+        padding: 8px 12px;
+        font-size: 0.82rem;
+    }
+    .comp-link {
+        padding: 3px 8px;
+        font-size: 0.78rem;
+        min-width: 50px;
+    }
+}
+
+@media (max-width: 1150px) {
+    .sidebar {
+        width: 240px;
+        min-width: 240px;
+        padding: 20px 10px;
+    }
+    .components-table th {
+        padding: 8px 10px;
+        font-size: 0.78rem;
+    }
+    .components-table td {
+        padding: 7px 10px;
+        font-size: 0.74rem;
+    }
+    .comp-link {
+        padding: 2px 6px;
+        font-size: 0.72rem;
+        min-width: 45px;
+    }
+}
+
+.components-table td {
+    vertical-align: middle;
+}
